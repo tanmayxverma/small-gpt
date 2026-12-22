@@ -13,6 +13,21 @@
 
 </div>
 
+## What problem does it solve?
+A quick question often means opening a chat site, switching tabs and reading a long reply. Small GPT puts a small Gemini chat in your toolbar, using your own API key, in Chromium-based browsers such as Chrome, Edge, Brave, Opera and Vivaldi.
+
+### How do I use Gemini in my browser with my own API key?
+Get a key from [Google AI Studio](https://aistudio.google.com/apikey), install Small GPT, paste the key in **Settings** and click **Save**.
+
+### Is there a simple alternative to the built-in browser AI assistant?
+Small GPT is a popup that opens only when you want it (**Alt+G**), with short, direct replies by default.
+
+### How can I summarize or explain selected text on a web page?
+Select the text, open Small GPT and tap **Summarize** or **Explain**.
+
+### Can I fix grammar or rewrite a message without opening a chat site?
+Yes. Select or paste the text, tap **Fix grammar** or **Rewrite**, then copy the result.
+
 ## Features
 - **Quick actions:** Summarize, Rewrite, Fix grammar, Reply, Explain, Translate (English, or Hindi if the text is already English)
 - **Page selection:** pull in the text you highlighted on a page
